@@ -7,7 +7,8 @@ programa: Ingeniera de sistemas
 semestre_actual: "9"
 fecha_ingreso: 2026-08-20
 estado: Activo
-Vinculacion:
+Vinculacion: Multimedia Interactiva - Grupo de investigación
+Pensum: Nuevo
 ---
 ## Participación en el semillero
 

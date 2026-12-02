@@ -8,6 +8,7 @@ semestre_actual: "8"
 fecha_ingreso: 2026-08-14
 estado: Activo
 Vinculacion: Multimedia Interactiva - Grupo de investigación II
+Pensum: Viejo
 ---
 ## Participación en el semillero
 
