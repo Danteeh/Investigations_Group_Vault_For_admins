@@ -7,7 +7,8 @@ programa: Ingeniera de sistemas
 semestre_actual: "8"
 fecha_ingreso: 2026-08-18
 estado: Activo
-Vinculacion:
+Vinculacion: GIIRA - Grupo de investigación
+pensum: Nuevo
 ---
 ## Participación en el semillero
 

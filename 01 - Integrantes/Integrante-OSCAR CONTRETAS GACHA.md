@@ -8,6 +8,7 @@ semestre_actual: "6"
 fecha_ingreso: 2026-08-14
 estado: Activo
 Vinculacion:
+Pensum: Nuevo
 ---
 Busca grupo o proyecto Relacionado a gamificacion o story telling de multimedia
 ## Participación en el semillero
